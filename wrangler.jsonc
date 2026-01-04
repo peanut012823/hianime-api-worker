@@ -1,5 +1,5 @@
 {
-  "name": "hianime-api",
+  "name": "hianime-api-worker",
   "main": "worker.js",
   "compatibility_date": "2025-12-27",
   "vars": {
